@@ -53,7 +53,13 @@ pCVR=P(conversion=1 | Ad,User,Context)
 
 ## 数据分析
 
+https://github.com/fs302/AlgoComp/wiki/DataAnalysis
+
 ## 特征
+
+https://github.com/fs302/AlgoComp/wiki/FeatureEngineering
 
 ## 模型尝试
 
+* LR
+* GBDT+LR
