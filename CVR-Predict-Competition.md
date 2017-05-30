@@ -51,6 +51,10 @@ pCVR=P(conversion=1 | Ad,User,Context)
 
 其中，N是测试样本总数，yi是二值变量，取值0或1，表示第i个样本的label，pi为模型预测第i个样本 label为1的概率。
 
+## 数据处理
+
+![dataFlow](http://7lrwig.com1.z0.glb.clouddn.com/DataFlow.jpg)
+
 ## 数据分析
 
 https://github.com/fs302/AlgoComp/wiki/DataAnalysis
